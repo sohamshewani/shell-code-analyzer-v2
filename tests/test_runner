@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Entry point for running all tests
+make check

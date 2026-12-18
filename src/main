@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# Entry point for the shell-code-analyzer
+
+. ./include/config.h
+. ./include/analysis.h
+. ./include/tracker.h
+. ./include/graph.h
+
+# Initialize config, analysis, tracker, and graph
+. ./src/config.c
+. ./src/analysis.c
+. ./src/tracker.c
+. ./src/graph.c
+
+# Main logic of the application
+main() {
+    # Application main logic here
+}
+
+main
